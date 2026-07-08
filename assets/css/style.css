@@ -1,0 +1,77 @@
+/* NAVBAR */
+
+.navbar{
+    background: #241447 !important;
+    padding: 18px 70px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.25);
+}
+
+.navbar-brand{
+    color:#000000 !important;
+    font-size:30px;
+    font-weight:700;
+}
+
+.navbar-nav .nav-link{
+    color:#7205ac !important;
+    font-size:17px;
+    font-weight:500;
+    margin-left:25px;
+    transition:.3s ease;
+    position:relative;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active{
+    color:#7205ac !important;
+}
+
+/* Animated Underline */
+
+.navbar-nav .nav-link::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:#7205ac;
+    transition:.35s;
+}
+
+.navbar-nav .nav-link:hover::after{
+    width:100%;
+}
+
+/* Dropdown */
+
+.dropdown-menu{
+    background:#2F1D59;
+    border:none;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.dropdown-item{
+    color:#fff;
+    transition:.3s;
+}
+
+.dropdown-item:hover{
+    background:#A78BFA;
+    color:#241447;
+}
+
+/* Mobile Toggle */
+
+.navbar-toggler{
+    border:2px solid #A78BFA;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+.navbar-toggler-icon{
+    filter:invert(1);
+}
